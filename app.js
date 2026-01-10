@@ -24,6 +24,7 @@ async function getInfo() {
 
     if (country === "") {
         errorEl.textContent = "Please Enter Country Name!!";
+        countryNameEl.textContent = "Sorry!";
         return;
     }
 
