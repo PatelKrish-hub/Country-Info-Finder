@@ -1,4 +1,4 @@
-// API = https://restcountries.com/v3.1/name/{country}
+ // API = https://restcountries.com/v3.1/name/{country}
 
 const inputEl = document.getElementById("input");
 const btnEl = document.getElementById("btn");
