@@ -15,7 +15,7 @@ const API_URL = "https://restcountries.com/v2/name/";
 async function getInfo() {
 
     errorEl.textContent = "";
-    countryNameEl.textContent = "";
+    countryNameEl.textContent = "Loading...";
     capitalEl.textContent = "";
     populationEl.textContent = "";
     regionEl.textContent = "";
@@ -47,7 +47,11 @@ async function getInfo() {
         regionEl.textContent = "Region: " + c.region;
 
     } catch (error) {
-        errorEl.textContent = "API Error!!";
+        errorEl.textContent = "Failed To Load Country!!";
+        countryNameEl.textContent = "";
+        capitalEl.textContent = "";
+        populationEl.textContent = "";
+        regionEl.textContent = "";
     }
 };
 
